@@ -10,6 +10,8 @@ namespace RestaurantApp
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Week2");
+            Console.Write("67");
         }
     }
 }
