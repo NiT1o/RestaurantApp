@@ -17,20 +17,23 @@
         new Restaurant(2, "Donglaishun Hot Pot", "Hot Pot", 4.6),
         new Restaurant(3, "Din Tai Fung", "Taiwanese Cuisine", 4.7)
     };
+            foreach (var restaurant in restaurants) {
+                Console.WriteLine($"{restaurant.Id}, {restaurant.Name},{restaurant.Type},{restaurant.Rating}");
 
+            }
             }
             public class Restaurant
             {
-                public int id { get; set; }
-                public string name { get; set; }
-                public string type { get; set; }
+                public int Id { get; set; }
+                public string Name { get; set; }
+                public string Type { get; set; }
                 public double Rating { get; set; }
 
                 public Restaurant(int id, string name, string type, double Rating)
                 {
-                    this.id = id;
-                    this.name = name;
-                    this.type = type;
+                    this.Id = id;
+                    this.Name = name;
+                    this.Type = type;
                     this.Rating = Rating;
                 
 
